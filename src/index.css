@@ -1,0 +1,125 @@
+@import 'tailwindcss';
+
+:root {
+  font-family: 'Suisse Intl', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --stroke-2: #1e1e24;
+}
+
+.dark-them {
+  --color-bg: #09090b;
+  --color-border: var(--stroke-2);
+  --color-divider: #141519;
+  --color-brand-surface: #114337;
+  --color-brand-accent: #19ecb7;
+
+  --text-primary: #ffffff;
+  --text-accent: #19ecb7;
+
+  --box-shadow-brand: inset 0 1px 8.3px rgba(44, 243, 176, 0.41);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: content-box;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 60s linear infinite;
+}
+
+@font-face {
+  font-family: 'Suisse Intl';
+  src: url('/fonts/SuisseIntl-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'Suisse Intl';
+  src: url('/fonts/SuisseIntl-Book.woff') format('woff');
+  font-weight: 450;
+  font-style: normal;
+  font-display: block;
+}
+
+.typography-logo {
+  @apply text-[24px] leading-[24px] tracking-[-0.02em] text-[var(--text-primary)];
+}
+
+.typography-subtitle-1-accent {
+  @apply text-[24px] leading-[105%] tracking-[-1.2px] text-[var(--text-accent)];
+}
+
+.typography-logo {
+  @apply text-[24px] leading-[24px] tracking-[-0.02em] text-[var(--text-primary)];
+}
+
+.typography-subtitle-1-accent {
+  @apply text-[24px] leading-[105%] tracking-[-1.2px] text-[var(--text-accent)];
+}
+
+.typography-title-1 {
+  @apply text-[64px] leading-[95%] tracking-[-1.2px] text-[var(--text-primary)];
+}
+
+.typography-tab-active {
+  @apply font-[450] text-[20px] leading-[48px] tracking-[-0.02em] text-white;
+}
+.typography-tab-inactive {
+  @apply font-[450] text-[20px] leading-[48px] tracking-[-0.02em] text-white/50;
+}
